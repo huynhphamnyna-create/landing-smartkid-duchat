@@ -120,7 +120,7 @@ input:focus,textarea:focus{outline:1px solid var(--r);border-color:var(--r)}
 <div id="lb" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:99;align-items:center;justify-content:center;padding:12px" onclick="this.style.display='none'"><img alt="" style="max-width:100%;max-height:100%"></div><script>
 // ====== CẤU HÌNH: dán URL Web App của Google Apps Script (Sheet Duchat) vào đây ======
 var SCRIPT_URL="https://script.google.com/macros/s/AKfycbyp6q1U4yqkHGkoLWpNUTp16JCSuTEymr1a3CJWEi8hKZPnVyf9aZJLafp2hz8wSVwWYg/exec";
-var PIXEL_ID="918004524327452";
+var PIXEL_ID="";
 (function(){if(!PIXEL_ID||PIXEL_ID.indexOf("PASTE")==0)return;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init",PIXEL_ID);fbq("track","PageView")})();
 function trk(){if(window.fbq)fbq.apply(null,arguments)}
 var icDone=false;function trkIC(){if(icDone)return;icDone=true;var p=get();trk("track","InitiateCheckout",{value:p.p,currency:"VND",content_name:p.n,content_type:"product"})}
